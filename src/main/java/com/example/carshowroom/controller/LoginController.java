@@ -22,19 +22,19 @@ public class LoginController {
 
         if (request.getUsername().equals(adminUser.getUsername()) &&
             request.getPassword().equals(adminUser.getPassword())) {
-            return "✅ Admin login successful! Welcome " + request.getUsername() + ".";
+            return "Admin login successful! Welcome " + request.getUsername() + ".";
         }
         else if (request.getUsername().equals(employeeUser.getUsername()) &&
                  request.getPassword().equals(employeeUser.getPassword())) {
-            return "✅ Employee login successful! Welcome " + request.getUsername() + ".";
+            return " Employee login successful! Welcome " + request.getUsername() + ".";
         }
         else {
-            return "❌ Invalid username or password.";
+            return " Invalid username or password.";
         }
     }
 
     @GetMapping("/")
     public String home() {
-        return "🚗 Car Showroom Login API is running... Use /login for admin or employee login.";
+        return "Car Showroom Login API is running... Use /login for admin or employee login.";
     }
 }
